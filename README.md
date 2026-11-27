@@ -2,7 +2,7 @@
 
 A static, single-page 3D toy for seeing the world the way a pet does. Explore a two-storey terrace house as an orange-and-white cat, a Shiba Inu or either of their two owners. As a pet you can compare animal and human vision. As an owner you can walk through the same rooms at adult eye height, pet both animals and fill their bowls. The game supports English and Chinese.
 
-**Live:** https://chengwq95.github.io/cat-dog-vision-simulator/
+**Live:** https://chengwq95.github.io/cat-dog-vision-simulator-v2/
 
 ## Preview
 
@@ -58,7 +58,7 @@ The living room TV plays a 16-second wildlife programme during the day. [Watch t
 - **Compare** mode with a draggable split, **Day / Lights off** and **Rain**.
 - **12 pet to-dos**: knock things off the table, bat the yarn, scratch the sofa, crawl into the box, eat kibble, catch the gecko, ride the robot vacuum, watch the bird from the upstairs windowsill, nap on the bed, survey from the car roof, rub against your owner, greet the passer-by at the gate.
 - **Feeding** — the cat eats from the shallow green bowl and the dog from the larger terracotta bowl, with water between them. Each animal has its own portions and meal to-do. Press **E** near your bowl to eat. Nuzzle either owner for a refill or switch to an owner and top up the bowl yourself.
-- **Playable owners.** The male owner cooks in the kitchen and sleeps upstairs at night. The female owner reads a pattern book near the stairs and visits the upstairs sewing corner in the evening. Take control of either to explore or finish five household tasks together. Pet the cat and dog, tend to their two bowls and greet the other owner. Outside, the neighbour still walks along the street and waves at the pets.
+- **Realistic Japanese / East Asian PBR `.glb` couple, flowing skirt cloth physics & Nordic-Japanese PBR furniture.** The boyfriend, girlfriend and street passer-by are sculpted, rigged East Asian `.glb` characters driven by hemisphere-continuous optical motion-capture animations (`AnimationMixer` multi-action weight blending with stride-matched ground speeds, live head/eye gaze tracking and blinking). The boyfriend has soft layered bangs and wears a crisp white crew-neck tee, slim warm-khaki chinos and white sneakers — chopping vegetables, checking the wok, relaxing on the sofa with a mug of coffee watching the wildlife TV programme, petting the animals and working at the upstairs study desk before sleeping upstairs at night. The girlfriend has soft airy bangs and wears a pastel sky-blue sakura-daisy A-line floral dress rigged with 8 radial 2-bone cloth chains (`Bip01 Skirt_0A/B..7A/B`) for real-time spring-damper breeze/stride billow and anti-clip lap drape, reading her pattern book, relaxing in the mid-century reading nook or sofa, and sewing upstairs. Core interior hero pieces — the 3-seater white-oak & oatmeal bouclé sofa with 4 dichromacy linen cushions, slatted oak media console, oak coffee table, Hiroshima oak dining set, multi-door champagne-steel refrigerator, Vienna-cane oak bed with washed sage-linen duvet, upstairs teal loveseat and sculpted walnut lounge armchairs — use multi-map PBR `.glb` models (albedo, metallic-roughness and tangent-space normal maps). Take control of either owner to explore, sit on sofas and chairs across the house, or finish five tasks together: pet the cat and dog, tend to their two bowls and share a warm hug with your partner. Outside, a neighbour walks along the street and waves at the pets.
 - **Live details** — the living room TV alternates between egrets in flight and a kingfisher diving from its perch. Switching the lights off pauses the programme. The standing fan oscillates upstairs, the clocks show the time and the wall calendar shows today's date.
 - **Collision everywhere**: furniture, small objects, stairs and the car all block the body, head and tail, with an automatic way out if you ever get wedged.
 - **EN / 中文** interface switch in the top bar. It follows your browser language until you choose, and your choice is saved in your browser (`localStorage`). Add `?lang=en` or `?lang=zh` to a link to open it in a given language.
@@ -79,14 +79,16 @@ On a touchscreen, use the left stick to walk or push it to the edge to run. Swip
 
 ## How to use
 
-No install or build step. Open the live site in a phone or desktop browser with WebGL, or serve the folder with any static server. On desktop you can also open `index.html` directly. Everything is in that one file: the house, animals, people and textures are all generated in code, and sound is made with the Web Audio API. Three.js r128 is loaded from cdnjs, so an internet connection is needed the first time.
+No build step required. Open the live GitHub Pages site in a mobile or desktop browser with WebGL, or serve the folder locally with any static HTTP server (for example `python3 -m http.server 8766`) so the browser can load the `.glb` character and furniture models under `assets/models/`.
 
 ## Deploy to GitHub Pages
 
 1. Repository **Settings → Pages**
 2. Source: **Deploy from a branch**, branch `main`, folder `/ (root)`
-3. Save and wait 1–2 minutes, then open `https://chengwq95.github.io/cat-dog-vision-simulator/`
+3. Save and wait 1–2 minutes, then open `https://chengwq95.github.io/cat-dog-vision-simulator-v2/`
 
-## License
+## License & Credits
 
-[MIT](LICENSE).
+- Code: [MIT](LICENSE).
+- 3D character base meshes & optical motion-capture clips: adapted from [Microsoft Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox) ([MIT License](https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md)).
+- 3D PBR interior furniture & plant assets: [Poly Haven](https://polyhaven.com/models) (CC0 1.0 Public Domain).
