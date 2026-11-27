@@ -1,8 +1,8 @@
-# Cat & Dog Vision Simulator
+# Paws & Eyes
 
 A static, single-page 3D toy for seeing the world the way a pet does. Explore a two-storey terrace house as an orange-and-white cat, a Shiba Inu or either of their two owners. As a pet you can compare animal and human vision. As an owner you can walk through the same rooms at adult eye height, pet both animals and fill their bowls. The game supports English and Chinese.
 
-**Live:** https://chengwq95.github.io/cat-dog-vision-simulator-v2/
+**Live:** https://chengwq95.github.io/paws-and-eyes/
 
 ## Preview
 
@@ -85,7 +85,7 @@ No build step required. Open the live GitHub Pages site in a mobile or desktop b
 
 1. Repository **Settings → Pages**
 2. Source: **Deploy from a branch**, branch `main`, folder `/ (root)`
-3. Save and wait 1–2 minutes, then open `https://chengwq95.github.io/cat-dog-vision-simulator-v2/`
+3. Save and wait 1–2 minutes, then open `https://chengwq95.github.io/paws-and-eyes/`
 
 ## License & Credits
 
